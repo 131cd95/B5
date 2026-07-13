@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+outputs/_test_*/
+outputs/tmp*/
+outputs/*
+models/*
+!models/.gitkeep
+data/voice_sessions/
+memory/conversations/
