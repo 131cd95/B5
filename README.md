@@ -185,6 +185,12 @@ python code/b5_memory.py --config configs/memory.yaml \
 | `*.md` | Markdown | 包含 Final Answer + Messages JSON + Trace JSON |
 | `memory_log.jsonl` | JSONL | 每行一条操作记录（timestamp + operation + status） |
 
+### 4.6 基础功能结果截图
+
+![ID 查找结果](docs/images/old search.png)
+
+![保存记忆结果](docs/images/save.png)
+
 ---
 
 ## 5. 进阶要求实现与演示
@@ -239,6 +245,10 @@ cat ../outputs/B5_keyword/selected_memory.json
 |---|---|---|
 | `selected_memory.json` | JSON | 含 `search_mode: "keyword"`, `score` 字段，每篇独立截断 |
 
+#### 示例图片
+
+![关键词检索结果](docs/images/search.png)
+
 ### 5.3 进阶功能 2：LLM 驱动对话摘要
 
 #### 功能说明
@@ -270,6 +280,8 @@ python code/b5_memory.py --config configs/memory.yaml --save_type conversation \
 # 查看 LLM 生成的摘要
 python -c "import json; d=json.load(open('outputs/B5_keyword/saved_memory.json')); print(d['summary'])"
 ```
+
+![LLM 摘要结果](docs/images/odesave.png)
 
 ---
 
